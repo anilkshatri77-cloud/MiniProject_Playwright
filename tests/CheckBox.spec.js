@@ -10,9 +10,10 @@ test ('Check Box Test', async({page}) => {
     
     await page.locator('#checkBoxOption2').check();
 
-    await page.locator('#checkBoxOption1', '#checkBoxOption2').uncheck();
+    await page.locator('#checkBoxOption1').uncheck();
+    await page.locator('#checkBoxOption2').uncheck();
 
     await page.waitForTimeout(5000);
 
-    
+
 });
